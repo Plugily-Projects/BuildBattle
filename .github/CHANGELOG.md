@@ -1,3 +1,6 @@
+### 5.1.12 Release (23.12.2026)
+* Changed Minigamesbox to 1.4.17
+
 ### 5.1.11 Release (23.12.2026)
 * Changed Minigamesbox to 1.4.16
 
